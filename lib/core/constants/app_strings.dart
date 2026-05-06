@@ -9,6 +9,7 @@ class AppStrings {
   static const onboardingSecondTitle = 'Твой прогресс';
   static const onboardingSecondDescription =
       'Сохраняй полезную привычку и возвращайся к вдохновляющим мыслям каждый день.';
+  static const onboardingNextButton = 'Далее';
   static const onboardingStartButton = 'Начать';
 
   static const paywallTitle = 'Получи полный доступ';

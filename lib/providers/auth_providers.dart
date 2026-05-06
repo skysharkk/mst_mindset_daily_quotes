@@ -12,11 +12,13 @@ class AuthProviders extends ChangeNotifier {
 
   Future<void> completeOnboarding() async {
     await _storageService.setOnboardingCompleted(true);
+    onboardingCompleted = true;
     notifyListeners();
   }
 
   Future<void> completePaywall() async {
     await _storageService.setSubscribed(true);
+    paywallCompleted = true;
     notifyListeners();
   }
 }
